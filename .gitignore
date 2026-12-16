@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+work/
+train.csv.gz
+test.csv.gz
+avito_submission_v2.csv
+final.zip
